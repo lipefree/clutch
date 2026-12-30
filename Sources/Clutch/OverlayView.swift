@@ -4,6 +4,7 @@ struct OverlayView: View {
     var mode: WindowMode
     let bindings: [Keybinding]
     var layout: WindowLayout = .standard
+    var showsBackground = true
 
     @Environment(\.colorScheme) private var colorScheme
     private var isDark: Bool { colorScheme == .dark }
@@ -70,7 +71,9 @@ struct OverlayView: View {
     }
 
     var body: some View {
-        if #available(macOS 26.0, *) {
+        if !showsBackground {
+            bar
+        } else if #available(macOS 26.0, *) {
             bar.glassEffect(.regular, in: Capsule())
         } else if #available(macOS 12.0, *) {
             bar.background(.regularMaterial, in: Capsule())

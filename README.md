@@ -2,7 +2,7 @@
 
 Hold **Option** to see what you can do with the windows on your Mac. Clutch shows a floating shortcut bar and sends your commands to [yabai](https://github.com/asmvik/yabai).
 
-![The Clutch overlay showing focus, fullscreen, move, resize and Spaces shortcuts](docs/overlay.png)
+![Clutch switches focus between the editor and the preview, then swaps their positions when Shift is held.](docs/focus-move.gif)
 
 ## Install
 
@@ -17,6 +17,8 @@ Hold **Option** to show the bar. Release it to hide the bar. Clutch runs in the 
 
 ## Shortcuts
 
+![The Clutch overlay showing focus, fullscreen, move, resize and Spaces shortcuts](docs/overlay.png)
+
 Keep the keys in the first column held down while you tap a direction. Release **R**, **S** or **Shift** to leave that mode.
 
 | Hold | Tap | Result |
@@ -30,6 +32,18 @@ Keep the keys in the first column held down while you tap a direction. Release *
 | ⌥ while expanded | H / L | Cycle through tiles while staying expanded |
 
 With a single tile, the overlay shows just the desktop shortcuts. Desktop navigation stays on the current display, skips native fullscreen Spaces and stops at either end.
+
+### Resize a window
+
+![Holding Option and R while pressing L or H makes the editor wider or narrower.](docs/resize.gif)
+
+### Switch Spaces and move windows
+
+![Clutch switches between two desktops, then moves the preview along with you when Shift is held.](docs/spaces.gif)
+
+### Toggle fullscreen and cycle through windows
+
+![⌥F expands the preview. H and L cycle between expanded windows. Pressing ⌥F again restores the split.](docs/fullscreen.gif)
 
 ## Manage Clutch
 
