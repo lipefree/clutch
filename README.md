@@ -1,6 +1,10 @@
 # Clutch
 
-Hold **Option** to see what you can do with the windows on your Mac. Clutch shows a floating shortcut bar and sends your commands to [yabai](https://github.com/asmvik/yabai).
+When I started using [Zellij](https://zellij.dev/), I found myself switching between terminal panes and tabs with the keyboard. Whenever I forgot a shortcut, I could just glance at the status bar at the bottom of the screen.
+
+On the desktop, I kept forgetting the shortcuts I’d set up for my window manager, so I’d end up reaching for the trackpad.
+
+So I built **Clutch** to bring Zellij’s shortcut hints to [yabai](https://github.com/asmvik/yabai) on macOS. Hold **Option** to see the available shortcuts in a floating bar. Add **Shift** and the bar shows you how to move windows.
 
 ![Clutch switches focus between the editor and the preview, then swaps their positions when Shift is held.](docs/focus-move.gif)
 
